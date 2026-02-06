@@ -603,8 +603,7 @@ def fastapi_app():
             return IntelResponseModel(
                 success=True,
                 score=result["score"],
-                status=result["status"],
-                data=result["raw_text"]
+                status=result["status"]
             )
         except Exception as e:
             return IntelResponseModel(success=False, score="0", status="error", error=str(e))
@@ -618,8 +617,7 @@ def fastapi_app():
             return IntelResponseModel(
                 success=True,
                 score=result["score"],
-                status=result["status"],
-                data=result["raw_text"]
+                status=result["status"]
             )
         except Exception as e:
             return IntelResponseModel(success=False, score="0", status="error", error=str(e))
@@ -633,8 +631,7 @@ def fastapi_app():
             return IntelResponseModel(
                 success=True,
                 score=result["score"],
-                status=result["status"],
-                data=result["raw_text"]
+                status=result["status"]
             )
         except Exception as e:
             return IntelResponseModel(success=False, score="0", status="error", error=str(e))
@@ -648,8 +645,7 @@ def fastapi_app():
             return IntelResponseModel(
                 success=True,
                 score=result["score"],
-                status=result["status"],
-                data=result["raw_text"]
+                status=result["status"]
             )
         except Exception as e:
             return IntelResponseModel(success=False, score="0", status="error", error=str(e))
